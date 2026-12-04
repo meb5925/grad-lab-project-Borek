@@ -17,7 +17,7 @@ The analysis uses Zernike-derived defocus to calculate accommodation gain, the r
 - [x] Calculate the FFT and plot gain as a function of stimulus frequency
 
 ## Next steps
-- Upload completed project code to repo
+- [x] Upload completed project code to repo
 
 
 ## Reflection
